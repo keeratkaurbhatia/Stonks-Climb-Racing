@@ -5,12 +5,10 @@
 </div>
   
 ## Introduction
----
 It's not a car. It's a bull. And you're riding it on the stock market in a game made with Unity. Welcome to the madness.
 Even looked at a stock chart and thought, "I could totally drive on that"? Well, now you can! Welcome to **Stonks Climb Racing** inspired by Hill Climb Racing. Forget boring old hills. Here, we ride the stonks! You are the legendary **Stonks Meme Guy**, and your mission is simple: navigate the wild ups and downs of a stock graph.
 
 ## The Game Plan
----
 The core gameplay follows the mechanics of Hill Climb Racing, but everything is reimagined through a **stock market lens**.
 
 ### The Terrain
@@ -26,12 +24,10 @@ Your bull doesn’t run on petrol. It runs on **Liquidity**. As you move forward
 To keep the run going, you must collect **Capital Injections**. These syringes are scattered across the chart and will instantly refill your liquidity, letting your bull charge onward.
 
 ## How to Tame the Bull
----
 - **Forward Arrow:** Moves the bull forward. Use this to charge up the peaks!
 - **Backward Arrow:** Moves the bull backward. Useful for slowing down or adjusting your position.
 
 ## Built With
----
 - **Game Engine:** Unity
 - **Programming Language:** C#
 - **Version Control:** Git & GitHub
