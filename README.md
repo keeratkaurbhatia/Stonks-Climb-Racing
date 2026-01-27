@@ -3,36 +3,98 @@
 <div align = "center">
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/2f97e52e-f85a-457b-a2a1-a2144f67c26c" />
 </div>
+  <br/>
   
-## Introduction
-It's not a car. It's a bull. And you're riding it on the stock market in a game made with Unity. Welcome to the madness.
-Even looked at a stock chart and thought, "I could totally drive on that"? Well, now you can! Welcome to **Stonks Climb Racing** inspired by Hill Climb Racing. Forget boring old hills. Here, we ride the stonks! You are the legendary **Stonks Meme Guy**, and your mission is simple: navigate the wild ups and downs of a stock graph.
+  [![Made with Unity](https://img.shields.io/badge/Made%20with-Unity-57b9d3.svg?style=flat&logo=unity)](https://unity3d.com)
 
-## The Game Plan
-The core gameplay follows the mechanics of Hill Climb Racing, but everything is reimagined through a **stock market lens**.
+<div align = "left">
 
-### The Terrain
-The track is designed as a stock chart, rising and falling just like real market prices.  We've smoothed out the gnarliest dips and peaks so your bull can actually run, but make no mistake—it's a wild ride.
+ **Stonks Climb Racing** reimagines financial concepts as a fast-paced, intuitive arcade game.  
+Inspired by *Hill Climb Racing*, the game turns the **stock market itself into a playable terrain**, allowing players to *feel* financial ups and downs instead of reading charts.
 
-### Your Steed
-You’re not driving a car. You’re riding a **Golden Bull** — a classic symbol of market optimism. The bull runs on wheels made of gold coins, giving the vehicle a unique identity that fits perfectly with the stock-market theme.
+No spreadsheets. No jargon. Just pure gameplay.
 
-### The Fuel
-Your bull doesn’t run on petrol. It runs on **Liquidity**. As you move forward, liquidity slowly drains, determining how long you can stay in the game.
+---
 
-### The Boost
-To keep the run going, you must collect **Capital Injections**. These syringes are scattered across the chart and will instantly refill your liquidity, letting your bull charge onward.
+## Game Concept
 
-## How to Tame the Bull
-- **Forward Arrow:** Moves the bull forward. Use this to charge up the peaks!
-- **Backward Arrow:** Moves the bull backward. Useful for slowing down or adjusting your position.
+Ever looked at a stock chart and thought, *“I could drive on that”*?  
+Now you can.
 
-## Built With
-- **Game Engine:** Unity
-- **Programming Language:** C#
-- **Version Control:** Git & GitHub
-- **Platform:** Web
+You play as the legendary **Stonks Meme Guy**, riding a **Golden Bull** across a dynamically generated stock graph. The goal is simple:
 
+> **Survive the market. Manage liquidity. Go as far as you can.**
 
+Every mechanic is a metaphor for financial decision-making, abstracted into intuitive gameplay.
 
+---
+
+## Core Gameplay Loop (Earn • Risk • Sustain)
+
+1. **Move Forward (Risk Exposure)**  
+   Riding faster helps you climb bullish peaks but drains liquidity faster.
+
+2. **Manage Liquidity (Resource Management)**  
+   Liquidity acts as fuel. Poor decisions or rough terrain drain it faster.
+
+3. **Collect Capital Injections (Recovery & Investment)**  
+   Strategic pickups instantly restore liquidity, allowing continued progress.
+
+4. **Progress Further on the Market Chart (Growth)**  
+   Distance travelled represents market survival and liquidity growth.
+
+---
+
+## Game Mechanics & Financial Abstractions
+
+### Terrain: Stock Market Graph
+- The track is shaped like a **stock price chart**
+- Smooth rises and dips represent bullish and bearish trends
+- Encourages players to adapt to volatility rather than brute-force speed
+
+### Vehicle: The Golden Bull
+- Symbolizes a bullish market
+- Gold-coin wheels reinforce the financial theme
+- Physics-based movement keeps gameplay skill-driven
+
+### Liquidity (Fuel System)
+- Liquidity replaces traditional fuel
+- Drains over time and with risky movement
+- Game ends when liquidity hits zero
+
+### Capital Injections (Boosts)
+- Scattered across the chart
+- Instantly refill liquidity
+- Represent external funding or strategic capital infusion
+
+---
+
+## Controls
+
+- **Forward Arrow (→)**: Accelerate forward  
+- **Backward Arrow (←)**: Brake / adjust position  
+
+Simple controls ensure accessibility while maintaining depth through physics and terrain interaction.
+
+---
+
+## Implementation
+
+- **Engine:** Unity (2D Physics)
+- **Procedural Terrain:** Smooth, noise-based stock graph generation
+- **Physics-Based Gameplay:** Torque, balance, and slope-based difficulty
+- **Playable Demo:** Fully functional prototype with core mechanics implemented
+
+---
+
+## Design & Creativity
+
+- Strong visual identity inspired by finance memes
+- Consistent stock-market symbolism throughout gameplay
+- Humor-driven theme lowers the barrier to understanding finance
+- Meme culture used as an onboarding tool, not just decoration
+
+**Click on the deployed link and enjoy riding the stonks!**
+
+</div>
 
